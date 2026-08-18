@@ -82,11 +82,11 @@ whole path from schema design to VPS deployment, monitoring and release.
 
 | Project | Domain | Role |
 |---|---|---|
-| [**Recruzen**](https://github.com/Mero-Vision/recruzen_api_swagger) | HR & Applicant Tracking SaaS | Lead developer |
-| [**Nistrax**](https://nistrax.com) | Multi-tenant SaaS POS & inventory | Full stack |
-| **Restroza** | Restaurant management platform | Full stack |
-| [**Skulix**](https://github.com/Mero-Vision/skulix_api_swagger) | School management system | Backend |
-| [**Cartyne**](https://github.com/Mero-Vision/cartyne_api_swagger) | E-commerce platform | Backend |
+| [**Recruzen**](https://recruzen.com/) | HR, ATS & job platform | Lead developer |
+| [**Nistrax**](https://nistrax.com/) | Multi-tenant SaaS POS & inventory | Full stack |
+| [**Restroza**](http://restroza.com/) | Restaurant management platform | Full stack |
+| [**Skulix**](https://www.skulix.com/) | School management system | Backend |
+| [**Cartyne**](https://cartyne.com/) | E-commerce platform | Backend |
 
 ---
 
