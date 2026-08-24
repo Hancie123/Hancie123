@@ -114,7 +114,7 @@ Verified certifications are listed on my LinkedIn profile.
 
 ### `06` &nbsp; ORGANIZATION
 
-**Mero Vision Pvt. Ltd.** — IT company based in Nepal, founded 2022.
+**Mero Vision Pvt. Ltd.** — IT company based in Nepal, founded 2024.
 Android, desktop and web applications.
 
 [![GitHub Org](https://img.shields.io/badge/GitHub-Mero--Vision-24292e?style=flat&logo=github&logoColor=white)](https://github.com/Mero-Vision)
