@@ -125,19 +125,31 @@ Android, desktop and web applications.
 
 ### `07` &nbsp; GITHUB ACTIVITY
 
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Hancie123&theme=default&hide_border=true&border_radius=8&date_format=M%20j%5B%2C%20Y%5D&background=FFFFFF&ring=059669&fire=059669&currStreakLabel=059669&sideLabels=6b7280&currStreakNum=0f1117&sideNums=0f1117&dates=9ca3af" width="470" alt="GitHub streak" />
-</p>
+<table width="100%">
+<tr>
+<td valign="top" width="50%">
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hancie123&theme=default" height="150" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hancie123&theme=default&utcOffset=5.75" height="150" />
-</p>
+**Languages I ship in**<br>
+<sub>Generated daily from my repos · HTML / CSS / Blade excluded</sub>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hancie123&theme=default" height="150" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hancie123&theme=default" height="150" />
-</p>
+<img src="https://raw.githubusercontent.com/Hancie123/Hancie123/main/metrics/languages.svg" width="100%" alt="Languages" />
+
+</td>
+<td valign="top" width="50%">
+
+**Streak**<br>
+<sub>Public contributions</sub>
+
+<img src="https://streak-stats.demolab.com/?user=Hancie123&hide_border=true&border_radius=8&background=FFFFFF00&ring=059669&fire=059669&currStreakLabel=059669&sideLabels=6b7280&currStreakNum=0f1117&sideNums=0f1117&dates=9ca3af" width="100%" alt="GitHub streak" />
+
+</td>
+</tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hancie123/Hancie123/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Hancie123/Hancie123/output/snake.svg" width="100%" alt="Contribution graph" />
+</picture>
 
 ---
 
