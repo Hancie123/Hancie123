@@ -6,7 +6,7 @@
 `SOFTWARE ENGINEER · FULL STACK`
 
 Building scalable SaaS products at **[Mero Vision](https://merovision.com)**.<br>
-Laravel · Flutter · TypeScript · Cloud-native
+Laravel · Flutter · TypeScript · Go · Rust · Tauri
 
 <sub>
 📍 Bhadrapur-2, Jhapa, Nepal &nbsp;·&nbsp;
@@ -31,7 +31,7 @@ Laravel · Flutter · TypeScript · Cloud-native
 ### `01` &nbsp; PROFILE
 
 Full-stack engineer focused on multi-tenant SaaS: Laravel/PHP on the backend,
-Flutter for mobile, TypeScript and NestJS for services. Comfortable owning the
+Flutter for mobile, Tauri for desktop, TypeScript, NestJS, Go and Rust for services. Comfortable owning the
 whole path from schema design to VPS deployment, monitoring and release.
 
 ---
@@ -94,9 +94,10 @@ whole path from schema design to VPS deployment, monitoring and release.
 
 | | |
 |---|---|
-| **Backend** | Laravel · PHP · NestJS · Node.js · Java · Python |
+| **Backend** | Laravel · PHP · NestJS · Node.js · Go · Rust · Java · Python |
 | **Frontend** | Next.js · React · TypeScript · JavaScript |
 | **Mobile** | Flutter · Dart |
+| **Desktop** | Tauri (Rust + web UI) |
 | **Data** | MySQL · PostgreSQL · Redis |
 | **Cloud & DevOps** | AWS (EC2 · S3 · Lambda) · Terraform · Kubernetes · Docker · Jenkins |
 | **Ops & Hosting** | Linux VPS · Nginx · Cloudflare R2 · Uptime Kuma |
