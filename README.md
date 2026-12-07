@@ -131,9 +131,26 @@ Android, desktop and web applications.
 <td valign="top" width="50%">
 
 **Languages I ship in**<br>
-<sub>Generated daily from my repos · HTML / CSS / Blade excluded</sub>
+<sub>Daily drivers</sub>
 
-<img src="https://raw.githubusercontent.com/Hancie123/Hancie123/main/metrics/languages.svg" width="100%" alt="Languages" />
+<p>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+</p>
+
+<sub>Also building with</sub>
+
+<p>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+</p>
 
 </td>
 <td valign="top" width="50%">
@@ -147,10 +164,6 @@ Android, desktop and web applications.
 </tr>
 </table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hancie123/Hancie123/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Hancie123/Hancie123/output/snake.svg" width="100%" alt="Contribution graph" />
-</picture>
 
 ---
 
